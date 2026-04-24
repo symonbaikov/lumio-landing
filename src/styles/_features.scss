@@ -1,0 +1,8 @@
+.feat-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+.c-wide { grid-column: span 3; }
+.c-third { grid-column: span 2; }
+.c-half { grid-column: span 3; }

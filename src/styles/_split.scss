@@ -1,0 +1,20 @@
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+
+  &.rev { direction: rtl; }
+  &.rev > * { direction: ltr; }
+
+  .copy { display: grid; gap: 18px; max-width: 48ch; }
+}
+
+.art {
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: var(--paper);
+  padding: 22px;
+  box-shadow: 0 30px 60px -40px rgba(8, 79, 9, 0.22);
+  min-height: 380px;
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Lumio">
+  <defs>
+    <linearGradient id="lumio-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#168118"/>
+      <stop offset="100%" stop-color="#084f09"/>
+    </linearGradient>
+  </defs>
+  <rect width="32" height="32" rx="8" fill="url(#lumio-bg)"/>
+  <g transform="translate(4 4)" fill="none" stroke="#eaf5e7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 18 L9 12 L13 15 L21 6"/>
+    <path d="M15 6 L21 6 L21 12"/>
+  </g>
+</svg>

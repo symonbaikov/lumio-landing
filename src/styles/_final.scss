@@ -1,0 +1,40 @@
+.final {
+  background:
+    radial-gradient(80% 90% at 10% 10%, rgba(62, 156, 53, 0.18), transparent 60%),
+    radial-gradient(80% 90% at 90% 90%, rgba(8, 79, 9, 0.25), transparent 60%),
+    linear-gradient(180deg, var(--g-800), var(--g-900));
+  color: #f4faf3;
+  border-radius: 28px;
+  padding: 72px;
+  margin: 40px 0;
+  display: grid;
+  gap: 24px;
+  justify-items: center;
+  text-align: center;
+  border: 1px solid var(--g-700);
+  position: relative;
+  overflow: hidden;
+
+  h2 { color: #f4faf3; max-width: 16ch; }
+  h2 em { color: #bde4b5; }
+  p { color: #c5d6c0; max-width: 54ch; }
+
+  .btn-primary { background: #f4faf3; color: var(--g-800); }
+  .btn-primary:hover { background: #fff; }
+  .btn-ghost { background: transparent; color: #f4faf3; border-color: rgba(244, 250, 243, 0.25); }
+  .btn-ghost:hover { border-color: #f4faf3; color: #f4faf3; }
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(244, 250, 243, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(244, 250, 243, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    pointer-events: none;
+    mask-image: radial-gradient(80% 80% at 50% 50%, #000, transparent);
+  }
+
+  > * { position: relative; z-index: 1; }
+}
