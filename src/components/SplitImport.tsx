@@ -65,9 +65,9 @@ export default function SplitImport() {
               Any bank. Any format. <em>Parsed in seconds.</em>
             </h2>
             <p className="lead">
-              Forward a statement to a dedicated inbox, drop it into the upload
-              zone, or connect a live feed via Plaid, Teller, or GoCardless.
-              Lumio figures out the rest.
+              Export a statement from your bank, drop it into the upload zone,
+              or sync receipts directly via Gmail. Lumio parses it with OCR and
+              figures out the rest.
             </p>
             <ul
               style={{
@@ -80,13 +80,13 @@ export default function SplitImport() {
                 color: "var(--ink-2)",
               }}
             >
-              <li>— 1,200+ bank layouts recognized out of the box</li>
-              <li>— Inbound email address per workspace</li>
-              <li>— Direct feeds via Plaid, Teller, GoCardless, TrueLayer</li>
-              <li>— API + webhook for everything else</li>
+              <li>— PDF, CSV, XLSX and image files supported</li>
+              <li>— OCR-powered parsing for scanned statements</li>
+              <li>— Gmail receipt sync, Google Drive &amp; Dropbox</li>
+              <li>— Native parsers for Kaspi Bank &amp; Bereke Bank</li>
             </ul>
             <div>
-              <a className="btn btn-ghost" href="#">Read the ingestion docs →</a>
+              <a className="btn btn-ghost" href="https://symonbaikov.github.io/lumio/" target="_blank" rel="noopener noreferrer">Read the ingestion docs →</a>
             </div>
           </div>
 
@@ -105,20 +105,20 @@ export default function SplitImport() {
             <div style={{ display: "grid", gap: 10 }}>
               <InboxRow
                 kind="PDF"
-                name="chase_operating_mar.pdf"
-                meta="inbox@lumio · 08:12 · 412 tx found"
+                name="kaspi_statement_mar.pdf"
+                meta="upload · 08:12 · 412 tx found"
                 status={<span className="badge ok">● parsed</span>}
               />
               <InboxRow
                 kind="CSV"
-                name="mercury_q1_export.csv"
+                name="bereke_export_q1.csv"
                 meta="drag-drop · 1,118 tx found"
                 status={<span className="badge ok">● parsed</span>}
               />
               <InboxRow
-                kind="API"
-                name="Plaid · Silicon Valley Bank"
-                meta="feed · syncing · 4 min ago"
+                kind="GML"
+                name="Gmail receipt sync"
+                meta="receipts · last synced 4 min ago"
                 status={<span className="badge ok">● live</span>}
               />
               <InboxRow

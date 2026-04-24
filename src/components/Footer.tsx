@@ -17,8 +17,8 @@ export default function Footer() {
               <LogoMark /> Lumio
             </a>
             <p>
-              Finance ops on autopilot — open core, quietly serious, built for
-              teams that close every month.
+              Finance ops on autopilot — open-source, privacy-first, built by{" "}
+              <a href="https://github.com/symonbaikov" target="_blank" rel="noopener noreferrer" style={{ color: "inherit", textDecoration: "underline" }}>Symon Baikov</a>.
             </p>
           </div>
           {COLUMNS.map((col) => (
@@ -35,7 +35,7 @@ export default function Footer() {
           ))}
         </div>
         <div className="foot-bottom">
-          <span>© 2026 Lumio Systems · MIT-licensed core</span>
+          <span>© 2026 Lumio · MIT-licensed · by Symon Baikov</span>
           <span>
             v2.4.0 · build&nbsp;e7a9c3d · status&nbsp;
             <span style={{ color: "var(--g-600)" }}>● all systems</span>

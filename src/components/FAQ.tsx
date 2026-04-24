@@ -3,19 +3,19 @@ type QA = { q: string; a: string };
 const ITEMS: QA[] = [
   {
     q: "Is my bank data actually safe?",
-    a: "Every workspace is encrypted at rest with its own key, never commingled. The hosted version runs in EU or US regions of your choice; self-hosted stays on your hardware. We hold SOC 2 Type II and publish quarterly pen-test reports.",
+    a: "Lumio is self-hosted — your data stays on your own hardware and never leaves your infrastructure. Every workspace is encrypted at rest, and the entire codebase is open for anyone to audit on GitHub.",
   },
   {
     q: "Can I try it without connecting my real accounts?",
     a: "Yes. Every new workspace ships with a demo company loaded with twelve months of realistic, anonymized transactions, so you can explore the full product before wiring anything up.",
   },
   {
-    q: "Does it replace QuickBooks / Xero / NetSuite?",
-    a: "Lumio can run as your general ledger, or sit on top of an existing one as the reconciliation and close layer — whichever fits your team better. We have two-way sync for QuickBooks Online, Xero, and NetSuite out of the box.",
+    q: "Does it replace my accounting software?",
+    a: "Lumio is not a full general ledger replacement — it's designed to complement your existing accounting tools. It handles the statement ingestion, categorization, and reconciliation layer, so your accountant can focus on the judgment calls.",
   },
   {
     q: "What if my bank isn't supported?",
-    a: "If we don't parse your format today, send us a sample statement and we usually ship a parser in 48 hours. Enterprise plans get custom parsers as part of onboarding.",
+    a: "Lumio currently has native parsers for Kaspi Bank and Bereke Bank, and uses OCR to handle scanned PDFs from most banks. If your bank's format isn't recognized, open an issue on GitHub with a sample statement and we'll add a parser.",
   },
   {
     q: "Wait — it's really, actually, totally free?",
@@ -23,7 +23,7 @@ const ITEMS: QA[] = [
   },
   {
     q: "How do you keep the lights on, then?",
-    a: "Lumio is maintained by a small core team and a growing community of contributors. If your company wants paid support, custom parsers, or a dedicated instance, we offer that as a separate service — but the product itself stays free for everyone.",
+    a: "Lumio is built and maintained by Symon Baikov and a growing community of contributors. It's an open-source project — contributions, bug reports, and stars on GitHub are the best way to support it.",
   },
 ];
 

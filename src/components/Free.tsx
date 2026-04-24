@@ -1,11 +1,11 @@
 const FEATURES = [
   "Unlimited transactions & statements",
   "Unlimited seats & entities",
-  "1,200+ bank parsers included",
-  "Plaid, Teller, GoCardless feeds",
+  "Kaspi Bank & Bereke Bank parsers built-in",
+  "Gmail, Google Drive & Dropbox sync",
   "Close checklist & approvals",
-  "Slack & Linear integrations",
-  "Self-host on Docker / k8s, or use ours",
+  "Telegram bot for scheduled reports",
+  "Self-host with Docker in one command",
   "Read-only auditor seats",
 ];
 
@@ -47,9 +47,9 @@ export default function Free() {
           </ul>
 
           <div className="free-cta">
-            <a href="#" className="btn btn-primary btn-lg">Get Lumio →</a>
-            <a href="#" className="btn btn-ghost btn-lg">Star on GitHub</a>
-            <a href="#" className="btn btn-ghost btn-lg">Read the install docs</a>
+            <a href="https://github.com/symonbaikov/lumio" className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Get Lumio →</a>
+            <a href="https://github.com/symonbaikov/lumio" className="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">Star on GitHub</a>
+            <a href="https://github.com/symonbaikov/lumio#readme" className="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">Read the install docs</a>
           </div>
         </div>
 

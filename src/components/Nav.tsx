@@ -18,8 +18,8 @@ export default function Nav() {
         </nav>
         <div className="nav-cta">
           <ThemeToggle />
-          <a href="#" className="btn btn-ghost">GitHub ★</a>
-          <a href="#" className="btn btn-primary">Web App</a>
+          <a href="https://github.com/symonbaikov/lumio" className="btn btn-ghost" target="_blank" rel="noopener noreferrer">GitHub ★</a>
+          <a href="https://lumio-app-production-627d.up.railway.app/dashboard" className="btn btn-primary" target="_blank" rel="noopener noreferrer">Web App</a>
         </div>
       </div>
     </header>

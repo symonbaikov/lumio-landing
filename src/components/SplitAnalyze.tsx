@@ -35,9 +35,6 @@ export default function SplitAnalyze() {
               <li>— Anomaly alerts with transaction-level context</li>
               <li>— Export to Looker, Metabase, or your warehouse</li>
             </ul>
-            <div>
-              <a className="btn btn-ghost" href="#">See analysis examples →</a>
-            </div>
           </div>
 
           <div className="art">

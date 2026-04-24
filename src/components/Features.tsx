@@ -19,15 +19,15 @@ export default function Features() {
             <span className="eyebrow">Ingestion</span>
             <h3>Drop a statement. Keep working.</h3>
             <p>
-              PDF, CSV, OFX, MT940 — Lumio parses any format from 1,200+ banks
-              and turns it into clean, typed transactions in seconds.
+              PDF, CSV, XLSX, images — Lumio uses OCR to parse bank statements
+              and turns them into clean, typed transactions in seconds.
             </p>
             <div className="mini">
-              <div className="row"><span>chase_mar26.pdf</span><span style={{ color: "var(--g-700)" }}>parsed · 412 tx</span></div>
+              <div className="row"><span>kaspi_mar26.pdf</span><span style={{ color: "var(--g-700)" }}>parsed · 412 tx</span></div>
               <div className="bar"><i style={{ width: "100%" }}></i></div>
-              <div className="row"><span>mercury_q1.csv</span><span style={{ color: "var(--g-700)" }}>parsed · 1,118 tx</span></div>
+              <div className="row"><span>bereke_q1.csv</span><span style={{ color: "var(--g-700)" }}>parsed · 1,118 tx</span></div>
               <div className="bar"><i style={{ width: "100%" }}></i></div>
-              <div className="row"><span>revolut_eur.ofx</span><span>parsing…</span></div>
+              <div className="row"><span>statement_scan.jpg</span><span>parsing…</span></div>
               <div className="bar"><i style={{ width: "68%" }}></i></div>
             </div>
           </article>

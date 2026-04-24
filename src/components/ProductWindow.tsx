@@ -20,9 +20,9 @@ export default function ProductWindow() {
           <div className="side-item"><span className="ico"></span> Rules</div>
           <div className="side-item"><span className="ico"></span> Reports</div>
           <div className="side-title" style={{ marginTop: 18 }}>Accounts</div>
-          <div className="side-item"><span className="ico"></span> Operating · USD</div>
-          <div className="side-item"><span className="ico"></span> Payroll · USD</div>
-          <div className="side-item"><span className="ico"></span> FX Reserve · EUR</div>
+          <div className="side-item"><span className="ico"></span> Kaspi · KZT</div>
+          <div className="side-item"><span className="ico"></span> Bereke · KZT</div>
+          <div className="side-item"><span className="ico"></span> Reserve · USD</div>
         </aside>
         <div className="main">
           <div className="main-top">
@@ -79,28 +79,28 @@ export default function ProductWindow() {
               <span style={{ textAlign: "right" }}>Amount</span>
             </div>
             <div className="trow">
-              <span>Stripe payout · ref 8892</span>
+              <span>Kaspi · incoming transfer</span>
               <span><span className="tag">revenue</span></span>
               <span><span className="badge ok">● reconciled</span></span>
-              <span className="amt" style={{ textAlign: "right", color: "var(--g-700)" }}>+$42,180.00</span>
+              <span className="amt" style={{ textAlign: "right", color: "var(--g-700)" }}>+₸18,500,000</span>
             </div>
             <div className="trow">
-              <span>AWS us-east-1</span>
+              <span>Vercel — hosting Mar</span>
               <span><span className="tag">infra</span></span>
               <span><span className="badge ok">● auto-matched</span></span>
-              <span className="amt" style={{ textAlign: "right" }}>−$8,942.17</span>
+              <span className="amt" style={{ textAlign: "right" }}>−$42.00</span>
             </div>
             <div className="trow">
-              <span>Gusto — payroll run 03/15</span>
+              <span>Payroll run 03/15</span>
               <span><span className="tag">payroll</span></span>
-              <span><span className="badge ok">● split · 12 rows</span></span>
-              <span className="amt" style={{ textAlign: "right" }}>−$86,204.44</span>
+              <span><span className="badge ok">● split · 6 rows</span></span>
+              <span className="amt" style={{ textAlign: "right" }}>−₸1,200,000</span>
             </div>
             <div className="trow">
-              <span>Wire — Acme GmbH</span>
-              <span><span className="tag">revenue</span></span>
-              <span><span className="badge warn">● review FX</span></span>
-              <span className="amt" style={{ textAlign: "right", color: "var(--g-700)" }}>+€12,000.00</span>
+              <span>Bereke · supplier payment</span>
+              <span><span className="tag">expenses</span></span>
+              <span><span className="badge warn">● needs review</span></span>
+              <span className="amt" style={{ textAlign: "right" }}>−₸340,000</span>
             </div>
           </div>
         </div>

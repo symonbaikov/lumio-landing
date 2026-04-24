@@ -29,9 +29,9 @@ export default function OpenSource() {
             <pre>
               <span className="c-mute"># clone, build, run — fully offline if you want</span>
               {"\n"}
-              <span className="c-prompt">$</span> git clone https://github.com/lumio/lumio.git{"\n"}
-              <span className="c-prompt">$</span> cd lumio && docker compose up{"\n"}
-              <span className="c-mute">✓ 49 services healthy  • 0 external calls  • http://localhost:3000</span>
+              <span className="c-prompt">$</span> git clone https://github.com/symonbaikov/lumio.git{"\n"}
+              <span className="c-prompt">$</span> cd lumio && make quick-dev{"\n"}
+              <span className="c-mute">✓ all services healthy  • 0 external calls  • http://localhost:3000</span>
               {"\n\n"}
               <span className="c-prompt">$</span> lumio ingest ./chase_march.pdf{"\n"}
               <span className="c-mute">✓ parsed 412 transactions in 1.8s  • stored locally  • nothing uploaded</span>
@@ -46,13 +46,13 @@ export default function OpenSource() {
               <span className="eyebrow">Code</span>
               <h3>Read before you commit.</h3>
               <p>
-                The entire codebase — backend in Go, frontend in TypeScript,
-                infra in Terraform — is public, documented, and audited by the
-                community.
+                The entire codebase — backend in NestJS/TypeScript, frontend in
+                Next.js/React, deployed via Docker — is public, documented, and
+                open for anyone to inspect.
               </p>
               <div className="oss-stats">
-                <span className="stars">★ 12.4k</span>
-                <span>482 contributors</span>
+                <a href="https://github.com/symonbaikov/lumio" target="_blank" rel="noopener noreferrer" className="stars">★ GitHub</a>
+                <span>by Symon Baikov</span>
                 <span>MIT</span>
               </div>
             </div>

@@ -14,8 +14,8 @@ export default function FinalCTA() {
             live. No credit card, no sales call, no dark patterns.
           </p>
           <div className="hero-cta">
-            <a href="#" className="btn btn-primary btn-lg">Start using Lumio</a>
-            <a href="#" className="btn btn-ghost btn-lg">Talk to the team</a>
+            <a href="https://github.com/symonbaikov/lumio" className="btn btn-primary btn-lg" target="_blank" rel="noopener noreferrer">Start using Lumio</a>
+            <a href="https://github.com/symonbaikov/lumio/issues" className="btn btn-ghost btn-lg" target="_blank" rel="noopener noreferrer">Talk to the team</a>
           </div>
         </div>
       </div>

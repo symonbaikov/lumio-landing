@@ -25,7 +25,7 @@ export default function Hero() {
           </strong>
         </p>
         <div className="hero-cta">
-          <a className="btn btn-primary btn-lg" href="#">
+          <a className="btn btn-primary btn-lg" href="https://github.com/symonbaikov/lumio" target="_blank" rel="noopener noreferrer">
             Download for free{" "}
             <svg
               width="16"
