@@ -4,11 +4,16 @@ export type Theme = "light" | "dark";
 
 const STORAGE_KEY = "lumio-theme";
 
+function getThemeForTimeOfDay(): Theme {
+  const hour = new Date().getHours();
+  return hour >= 6 && hour < 18 ? "light" : "dark";
+}
+
 function getInitial(): Theme {
   if (typeof window === "undefined") return "light";
   const saved = localStorage.getItem(STORAGE_KEY) as Theme | null;
   if (saved === "light" || saved === "dark") return saved;
-  return window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  return getThemeForTimeOfDay();
 }
 
 export function useTheme() {
