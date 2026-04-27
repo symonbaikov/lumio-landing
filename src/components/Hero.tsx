@@ -42,7 +42,14 @@ export default function Hero() {
               <path d="M5 21h14" />
             </svg>
           </a>
-          <a className="btn btn-ghost btn-lg" href="#">Learn more</a>
+          <a
+            className="btn btn-ghost btn-lg"
+            href="https://symonbaikov.github.io/lumio/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Learn more
+          </a>
         </div>
         <div className="hero-meta">
           <span><span className="check">✓</span> 100% open source · MIT</span>

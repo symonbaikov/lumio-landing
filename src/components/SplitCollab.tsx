@@ -30,7 +30,14 @@ export default function SplitCollab() {
               <li>— Slack &amp; Linear two-way sync</li>
             </ul>
             <div>
-              <a className="btn btn-ghost" href="#">How teams collaborate in Lumio →</a>
+              <a
+                className="btn btn-ghost"
+                href="https://symonbaikov.github.io/lumio/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                How teams collaborate in Lumio →
+              </a>
             </div>
           </div>
 
